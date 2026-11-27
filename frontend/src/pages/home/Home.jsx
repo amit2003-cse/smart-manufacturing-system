@@ -1,5 +1,5 @@
 import React from 'react';
-import { Package, Scan, Activity, TrendingUp, ArrowRight, MessageCircle, HelpCircle, Sparkles, Barcode, CheckCircle2 } from 'lucide-react';
+import { Package, Scan, Activity, TrendingUp, ArrowRight, MessageCircle, Sparkles, Barcode, CheckCircle2 } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 import { useRecoilState } from 'recoil';
 import { unitBoxesDBState, qcState, combinedBoxesDBState } from '../../store/atoms';
